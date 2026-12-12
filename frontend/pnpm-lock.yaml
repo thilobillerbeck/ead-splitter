@@ -10,7 +10,7 @@ importers:
     dependencies:
       preact:
         specifier: ^11.0.1
-        version: 11.2.0
+        version: 11.3.0
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.5.15
@@ -20,7 +20,7 @@ importers:
         version: 2.3.10
       '@rsbuild/plugin-preact':
         specifier: ^2.1.0
-        version: 2.1.0(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(preact@11.2.0)
+        version: 2.1.0(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(preact@11.3.0)
       the-new-css-reset:
         specifier: ^1.11.3
         version: 1.11.3
@@ -375,8 +375,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  preact@11.2.0:
-    resolution: {integrity: sha512-/HfHI/7N84e6GrWBJ3J280z3mLaRJiDcSvj/A+y/4AbLnND/1UlGHe1sR6oYuTGwId0nP7dqDU9OnLxMPZ7xBg==}
+  preact@11.3.0:
+    resolution: {integrity: sha512-wVrk8JgYg6prRFvdGssPI+ZDFNKc5sAlihtovQ/9ZiLYgqctQMGCzlXuPUeYuAO7WwjTPLhvsrD+xMrHZqdKfg==}
     peerDependencies:
       preact-render-to-string: '>=6.7.0'
     peerDependenciesMeta:
@@ -462,9 +462,9 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@prefresh/core@1.5.11(preact@11.2.0)':
+  '@prefresh/core@1.5.11(preact@11.3.0)':
     dependencies:
-      preact: 11.2.0
+      preact: 11.3.0
 
   '@prefresh/utils@1.2.1': {}
 
@@ -475,11 +475,11 @@ snapshots:
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
 
-  '@rsbuild/plugin-preact@2.1.0(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(preact@11.2.0)':
+  '@rsbuild/plugin-preact@2.1.0(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(preact@11.3.0)':
     dependencies:
-      '@prefresh/core': 1.5.11(preact@11.2.0)
+      '@prefresh/core': 1.5.11(preact@11.3.0)
       '@prefresh/utils': 1.2.1
-      '@rspack/plugin-preact-refresh': 2.0.1(@prefresh/core@1.5.11(preact@11.2.0))(@prefresh/utils@1.2.1)(@rspack/core@2.3.7(@swc/helpers@0.5.24))
+      '@rspack/plugin-preact-refresh': 2.0.1(@prefresh/core@1.5.11(preact@11.3.0))(@prefresh/utils@1.2.1)(@rspack/core@2.3.7(@swc/helpers@0.5.24))
       '@swc/plugin-prefresh': 13.0.0
     optionalDependencies:
       '@rsbuild/core': 2.3.10
@@ -556,9 +556,9 @@ snapshots:
     optionalDependencies:
       '@swc/helpers': 0.5.24
 
-  '@rspack/plugin-preact-refresh@2.0.1(@prefresh/core@1.5.11(preact@11.2.0))(@prefresh/utils@1.2.1)(@rspack/core@2.3.7(@swc/helpers@0.5.24))':
+  '@rspack/plugin-preact-refresh@2.0.1(@prefresh/core@1.5.11(preact@11.3.0))(@prefresh/utils@1.2.1)(@rspack/core@2.3.7(@swc/helpers@0.5.24))':
     dependencies:
-      '@prefresh/core': 1.5.11(preact@11.2.0)
+      '@prefresh/core': 1.5.11(preact@11.3.0)
       '@prefresh/utils': 1.2.1
     optionalDependencies:
       '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
@@ -636,7 +636,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  preact@11.2.0: {}
+  preact@11.3.0: {}
 
   the-new-css-reset@1.11.3: {}
 
